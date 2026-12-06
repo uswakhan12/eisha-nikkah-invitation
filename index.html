@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nikkah Invitation</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:wght@400;500;600&family=Dancing+Script:wght@500;600&family=Jost:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE   occasion, hushed and formal
+   IDEA    a blind-embossed card tied with a satin bow, unwrapped by the guest
+   PICTURE the embossed card itself, then an engraving of the venue and drapery
+   COLOUR  tea pink paper and satin throughout, rosewood ink
+   TYPE    Dancing Script names, Cormorant Garamond, Jost for small print
+   LAYOUT  one phone-width card; on a laptop it stands centred on the palest pink */
+:root{color-scheme:light;--paper:#fbeae5;--tea:#e5b8ae;--blush:#f0cec6;--ink:#4a2d2b;--soft:#6b4643}
+*{box-sizing:border-box;min-width:0}
+html{background:#fdf3f0}
+html.closed,html.closed body{overflow:hidden;height:100%}
+body{margin:0;color:var(--ink);font:400 18px/1.5 "Cormorant Garamond",Georgia,serif;text-align:center;overflow-x:clip}
+main{position:relative;width:100%;max-width:480px;margin:0 auto;background:var(--paper);container-type:inline-size;box-shadow:0 0 50px #6b3a3333;overflow:clip}
+h1,h2,p{margin:0;font-weight:400;font-variant-numeric:lining-nums}
+.script{font-family:"Dancing Script","Snell Roundhand",cursive;font-weight:500;line-height:1.15}
+.ar{font-family:Amiri,"Geeza Pro",serif;line-height:1.7}
+section{position:relative}
+
+.card{height:clamp(160cqw,100svh,196cqw);background:var(--tea) url(img/card.jpg) center/100% 100%;display:grid;place-items:center;overflow:hidden}
+.words{width:64cqw;display:grid;justify-items:center}
+.words .ar{font-size:4.5cqw;margin-bottom:3cqw}
+.words .fam{font-size:max(14px,4.1cqw);line-height:1.25}
+.words h1{font-size:7.9cqw;font-weight:600;white-space:nowrap;margin:5cqw 0 5cqw;text-shadow:0 1px 0 #ffffff80}
+.words h1 span{display:block}
+.words h1 .amp{font:400 6cqw/1.5 "Cormorant Garamond",Georgia,serif}
+.words .what{font-size:max(15px,4.3cqw);line-height:1.25}
+.words .date{font-size:5cqw;line-height:1.3;margin:3cqw 0 2.5cqw}
+.words .place{font-size:5cqw;line-height:1.2}
+.words .city{font:400 13px/1.6 Jost,sans-serif;letter-spacing:.1em}
+.words>*{transition:opacity 1.1s ease,translate 1.1s ease}
+.words>:nth-child(2){transition-delay:1.7s}.words>:nth-child(1){transition-delay:1.5s}
+.words>:nth-child(3){transition-delay:2s}.words>:nth-child(4){transition-delay:2.4s}
+.words>:nth-child(n+5){transition-delay:2.7s}
+.closed .words>*{opacity:0;translate:0 8px;transition:none}
+
+.cover{position:absolute;inset:0;z-index:2;border:0;padding:0;background:none;cursor:pointer;color:var(--ink);font:inherit;-webkit-tap-highlight-color:transparent;overflow:hidden;display:none}
+.closed .cover,.opening .cover{display:block}
+.veil{position:absolute;inset:0;background:url(img/veil.jpg) center/cover;opacity:.5;transition:opacity 1.5s 1.1s ease}
+.half{position:absolute;width:132cqw;height:132cqw;left:-16cqw;top:calc(50% - 40cqw);background:url(img/bow.png) center/100% 100%;filter:drop-shadow(0 7px 8px #7a433b59)}
+.hl{clip-path:inset(0 50% 0 0);transform-origin:0 30%}
+.hr{clip-path:inset(0 0 0 50%);transform-origin:100% 30%}
+.hint{position:absolute;left:0;right:0;top:24%;font-size:8cqw;transition:opacity .4s}
+.opening .veil,.opening .hint{opacity:0}
+.opening .hl{animation:pl 2.8s both}
+.opening .hr{animation:pr 2.8s both}
+@keyframes pl{0%{transform:none;animation-timing-function:ease-in-out}32%{transform:translate(-3cqw,2cqw) rotate(5deg) scaleY(1.05);animation-timing-function:cubic-bezier(.6,0,.4,1)}100%{transform:translate(-105cqw,-4cqw) rotate(13deg) scaleY(.8)}}
+@keyframes pr{0%{transform:none;animation-timing-function:ease-in-out}32%{transform:translate(3cqw,2cqw) rotate(-5deg) scaleY(1.05);animation-timing-function:cubic-bezier(.6,0,.4,1)}100%{transform:translate(105cqw,-4cqw) rotate(-13deg) scaleY(.8)}}
+.cover:focus-visible{outline:3px solid var(--ink);outline-offset:-8px}
+.closed .half{animation:breathe 3.6s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.018)}}
+
+.count{background:linear-gradient(#e6bab0,var(--blush));padding:40px 16px 34px}
+.count h2,.loc h2{font-size:38px;line-height:1.1}
+.plaque{position:relative;width:min(100%,370px);margin:20px auto 18px;color:var(--ink);padding:24px 26px 22px}
+.plaque svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 3px 5px #96594f59)}
+.nums{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.nums b{display:block;font-weight:500;font-size:34px;line-height:1.05;font-variant-numeric:lining-nums tabular-nums}
+.nums span{font:400 13px/1.4 Jost,sans-serif}
+.count .script{font-size:34px}
+
+.loc{padding:60px 24px 56px;background:linear-gradient(#fdf1ed,#f8e0d9)}
+.loc .script{font-size:44px;margin:14px 0 6px}
+.loc .city{font:400 16px/1.5 Jost,sans-serif;letter-spacing:.08em}
+.loc img{display:block;width:calc(100% + 24px);height:auto;margin:22px -12px 28px}
+.btn{display:inline-block;min-height:48px;padding:11px 26px;color:var(--ink);text-decoration:none;font:400 16px/24px Jost,sans-serif;border:1px solid #8a5a54;outline:1px solid #8a5a54;outline-offset:3px;transition:background .2s}
+.btn:hover{background:#ffffffa6}
+.btn:focus-visible{outline:3px solid var(--ink)}
+
+.day{aspect-ratio:1536/2720;background:url(img/curtain.jpg) center/100% 100%;display:grid;place-items:center;padding:24cqw 22cqw 10cqw}
+.day .script{font-size:15cqw}
+.day .when{font-size:5.6cqw;line-height:1.35;margin:4cqw 0 8cqw}
+.day .time{font-size:13cqw;line-height:1;font-weight:500;font-variant-numeric:lining-nums;white-space:nowrap}
+.day .time small{font-size:6cqw;font-weight:500}
+.day .ev{font-size:7cqw;margin:1cqw 0 9cqw}
+.day i{display:block;width:1px;height:12cqw;background:#8a5a54;margin:0 auto 5cqw}
+
+.end{padding:54px 24px 26px;background:linear-gradient(var(--blush),#e6bab0)}
+.credit{margin-top:34px;font:400 15px/1.3 Jost,sans-serif}
+.credit div{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:10px}
+.credit a{display:inline-flex;align-items:center;gap:7px;min-height:44px;color:var(--ink);text-decoration:none}
+.credit svg{width:22px;height:22px;flex:none}
+.credit a:hover span{text-decoration:underline;text-underline-offset:3px}
+.credit a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.end .script{font-size:min(46px,11.7cqw)}
+.end p+p{font-size:min(20px,5.1cqw);margin-top:10px}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+</style>
+<script>document.documentElement.classList.add('closed')</script>
+</head>
+<body>
+<main>
+  <section class="card">
+    <div class="words">
+      <p class="ar" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <p class="fam">Together with<br>their families</p>
+      <h1 class="script"><span>Dr. Eisha Khan</span><span class="amp">&amp;</span><span>Dr. Syed Ghous Sha</span></h1>
+      <p class="what">invite you to their Nikkah</p>
+      <p class="date">26.12.2026<br>1:30 PM</p>
+      <p class="place">Faletti’s Grand</p>
+      <p class="city">Bahawalpur</p>
+    </div>
+    <button class="cover" id="cover" aria-label="Open the invitation">
+      <span class="veil"></span><span class="half hl"></span><span class="half hr"></span>
+      <span class="hint script">Tap to open</span>
+    </button>
+  </section>
+
+  <section class="count">
+    <h2>Countdown</h2>
+    <div class="plaque">
+      <svg viewBox="0 0 370 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M14 12Q50 12 70 8T120 10Q150 10 165 3Q185-5 205 3Q220 10 250 10T300 8T356 12Q352 24 364 28Q372 50 364 72Q352 76 356 88Q320 88 300 92T250 90Q220 90 205 97Q185 105 165 97Q150 90 120 90T70 92T14 88Q18 76 6 72Q-2 50 6 28Q18 24 14 12Z" fill="#fdf1ed" stroke="#d09d93" stroke-width="1.5"/>
+        <path d="M21 18Q60 17 80 14T125 16Q152 16 168 9Q185 2 202 9Q218 16 245 16T290 14T349 18Q348 29 358 33Q364 50 358 67Q348 71 349 82Q310 83 290 86T245 84Q218 84 202 91Q185 98 168 91Q152 84 125 84T80 86T21 82Q22 71 12 67Q6 50 12 33Q22 29 21 18Z" fill="none" stroke="#c08a80" stroke-width=".8"/>
+      </svg>
+      <div class="nums" id="nums">
+        <div><b>0</b><span>Days</span></div><div><b>0</b><span>Hours</span></div><div><b>0</b><span>Minutes</span></div><div><b>0</b><span>Seconds</span></div>
+      </div>
+    </div>
+    <p class="script" id="soon">See you soon!</p>
+  </section>
+
+  <section class="loc">
+    <h2>Location</h2>
+    <p class="script">Faletti’s Grand</p>
+    <p class="city">Bahawalpur</p>
+    <img src="img/venue.svg" width="1340" height="800" alt="Drawing of the front of Faletti’s Grand, Bahawalpur">
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Faletti%27s%20Grand%20Bahawalpur">Get directions</a>
+  </section>
+
+  <section class="day">
+    <div>
+      <h2 class="script">The Day</h2>
+      <p class="when">Saturday<br>26 December 2026</p>
+      <i></i>
+      <p class="time">1:30 <small>PM</small></p>
+      <p class="ev">Nikkah</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikkah%20of%20Dr.%20Eisha%20Khan%20and%20Dr.%20Syed%20Ghous%20Sha&dates=20261226T083000Z/20261226T083000Z&location=Faletti%27s%20Grand%2C%20Bahawalpur">Add to calendar</a>
+    </div>
+  </section>
+
+  <section class="end">
+    <p class="script">With love &amp; duas</p>
+    <p>We look forward to celebrating with you.</p>
+    <div class="credit">
+      Designed by
+      <div>
+        <a href="https://www.instagram.com/elanora.designs/" target="_blank" rel="noopener" aria-label="Elanora Designs on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#4a2d2b"/><g fill="none" stroke="#fdf1ed" stroke-width="1.7"><rect x="4.6" y="4.6" width="14.8" height="14.8" rx="4.4"/><circle cx="12" cy="12" r="3.5"/></g><circle cx="16.3" cy="7.7" r="1.1" fill="#fdf1ed"/></svg>
+          <span>Elanora Designs</span>
+        </a>
+        and
+        <a href="https://www.linkedin.com/in/uswa-khan-070b85260/" target="_blank" rel="noopener" aria-label="Uswa Khan on LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#4a2d2b"/><g fill="#fdf1ed"><circle cx="6.6" cy="6.7" r="1.75"/><path d="M5.1 9.7h3V19h-3zM10 9.7h2.9V11c.5-.8 1.500-1.500 3-1.500 2.700 0 3.400 1.700 3.400 4.200V19h-3v-4.700c0-1.200-.3-2.200-1.500-2.200-1.300 0-1.800.9-1.800 2.200V19h-3z"/></g></svg>
+          <span>Uswa Khan</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+{
+  const root=document.documentElement,$=id=>document.getElementById(id);
+  $('cover').addEventListener('click',()=>{
+    if(!root.classList.contains('closed'))return;
+    root.classList.add('opening');root.classList.remove('closed');
+    setTimeout(()=>root.classList.remove('opening'),2850);
+  });
+  scrollTo(0,0);
+
+  const target=Date.parse('2026-12-26T13:30:00+05:00'),cells=$('nums').querySelectorAll('b');
+  const tick=()=>{
+    const s=Math.max(0,Math.floor((target-Date.now())/1000));
+    [Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60].forEach((v,i)=>cells[i].textContent=v);
+    if(!s)$('soon').textContent='Alhamdulillah, the day is here';
+  };
+  tick();setInterval(tick,1000);
+}
+</script>
+</body>
+</html>
