@@ -55,8 +55,8 @@ Everything is in `index.html`. Some details appear in more than one place, so se
 
 Time zones:
 
-- The countdown uses Pakistan time: `2026-12-26T13:30:00+05:00`.
-- The calendar link uses UTC, which is 5 hours behind: `20261226T083000Z` is 1:30 PM in Pakistan.
+- The countdown uses Pakistan time: `2026-12-26T13:00:00+05:00`.
+- The calendar link uses UTC, which is 5 hours behind: `20261226T080000Z` is 1:00 PM in Pakistan.
 
 The pink of the bow, flowers and curtains is part of the image files, so changing the colours in `index.html` does not change them.
 
