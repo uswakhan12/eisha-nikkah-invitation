@@ -142,7 +142,7 @@ section{position:relative}
       <i></i>
       <p class="time">12:00 <small>PM</small></p>
       <p class="ev">Nikkah</p>
-      <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikkah%20of%20Dr.%20Eisha%20Khan%20and%20Dr.%20Syed%20Ghous%20Sha&dates=20261226T080000Z/20261226T080000Z&location=Faletti%27s%20Grand%2C%20Bahawalpur">Add to calendar</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikkah%20of%20Dr.%20Eisha%20Khan%20and%20Dr.%20Syed%20Ghous%20Sha&dates=20261226T070000Z/20261226T070000Z&location=Faletti%27s%20Grand%2C%20Bahawalpur">Add to calendar</a>
     </div>
   </section>
 
@@ -175,7 +175,7 @@ section{position:relative}
   });
   scrollTo(0,0);
 
-  const target=Date.parse('2026-12-26T13:00:00+05:00'),cells=$('nums').querySelectorAll('b');
+  const target=Date.parse('2026-12-26T12:00:00+05:00'),cells=$('nums').querySelectorAll('b');
   const tick=()=>{
     const s=Math.max(0,Math.floor((target-Date.now())/1000));
     [Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60].forEach((v,i)=>cells[i].textContent=v);
